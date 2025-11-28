@@ -1,0 +1,41 @@
+.date-form {
+  display: flex;
+  gap: 16px;
+  align-items: flex-end;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  color: #475569;
+  margin-bottom: 4px;
+}
+
+.form-group input[type="date"] {
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  font-size: 14px;
+  width: 170px;
+}
+
+.button-primary {
+  padding: 10px 16px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.button-primary:hover {
+  background: #1e4ddb;
+}
+
+.form-error {
+  color: #dc2626;
+  font-size: 14px;
+  margin-left: 10px;
+}

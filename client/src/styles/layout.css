@@ -1,0 +1,26 @@
+.header {
+  background: white;
+  padding: 16px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.header-title {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.page-title {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.loading {
+  margin-top: 16px;
+}
+
+.error {
+  margin-top: 16px;
+  color: #dc2626;
+  font-weight: 500;
+}
